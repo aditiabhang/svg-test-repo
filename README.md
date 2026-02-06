@@ -59,6 +59,22 @@ Browsers refuse to render images when Content-Type says "text".
 
 ---
 
+## Test 7: Mermaid diagram (native support)
+
+```mermaid
+graph LR
+    A[Service A] --> B[Service B]
+    B --> C[(Database)]
+```
+
+---
+
+## Test 8: Externally hosted SVG (GitHub raw)
+
+![External SVG](https://raw.githubusercontent.com/aditiabhang/svg-test-repo/main/docs/diagram.svg)
+
+---
+
 ## Workarounds
 
 1. **Link instead of embed** — SVGs render correctly when opened directly
